@@ -39,6 +39,17 @@ export default function Sidebar() {
           );
         })}
       </nav>
+      <div className="px-3 pb-2">
+        <a
+          href="/download"
+          target="_blank"
+          rel="noreferrer"
+          className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium text-slate-400 transition hover:bg-slate-800 hover:text-white"
+        >
+          <span className="w-5 text-center">↓</span>
+          下载 App
+        </a>
+      </div>
       <div className="px-6 py-4 text-xs text-slate-500">短信监控管理平台</div>
     </aside>
   );

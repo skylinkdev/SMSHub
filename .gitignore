@@ -7,6 +7,7 @@
 /.next/
 /out/
 next-env.d.ts
+*.tsbuildinfo
 
 # production
 /build
@@ -25,6 +26,14 @@ android/.gradle/
 android/local.properties
 android/**/build/
 android/.idea/
+# 签名材料不入库
+android/keystore.properties
+android/keystore/*.jks
+android/keystore/*.keystore
+android/.kotlin/
 
 .vercel
 .env*
+
+# 本地工作区数据与临时文件
+.workbuddy-ai/
